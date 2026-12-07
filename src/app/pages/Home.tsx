@@ -306,7 +306,7 @@ function MarqueeRow({ logos, reverse = false, duration = 70 }: { logos: string[]
     >
       {[0, 1].map((k) => (
         <ul key={k} className="flex shrink-0 gap-3 pr-3 lg:gap-5 lg:pr-5" aria-hidden={k === 1}>
-          {logos.map((src, i) => (
+          {[...logos, ...logos].map((src, i) => (
             <li key={i} className="grid h-28 w-52 shrink-0 place-items-center rounded-2xl border border-[#000509]/10 bg-white px-8 lg:h-40 lg:w-72 lg:px-10">
               <img src={src} alt={k === 0 ? "Partner logo" : ""} className="max-h-14 w-full object-contain lg:max-h-20" loading="lazy" />
             </li>
