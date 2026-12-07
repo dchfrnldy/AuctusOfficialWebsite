@@ -1,0 +1,10 @@
+{
+  "description": "Explore Auctus, a refreshed company website showcasing its brand, services, and company story through engaging content and design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
