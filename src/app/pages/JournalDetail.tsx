@@ -38,7 +38,6 @@ export default function JournalDetail() {
       <article className={`${pad} pb-24`}>
         <div className="mx-auto max-w-[760px] space-y-6 text-xl font-medium leading-relaxed">
           {(postBodies[p.slug] ?? []).map((t, k) => <p key={k}>{t}</p>)}
-          <p className={`${serif} text-base`}>Dummy content: replace with the real article.</p>
         </div>
       </article>
 

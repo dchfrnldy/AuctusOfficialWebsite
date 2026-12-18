@@ -1,9 +1,9 @@
+import fullTeam from "../../assets/team/full-team.jpg";
 import { useEffect, useRef, useState } from "react";
 import { animate, motion, useInView } from "motion/react";
 import { Link } from "react-router";
-import { Image as ImageIcon } from "lucide-react";
 import { engines, team } from "../data";
-import { Alt, Eyebrow, PageHeader, Tbd, display, pad, sans, serif } from "../ui";
+import { Alt, Eyebrow, PageHeader, display, pad, sans, serif } from "../ui";
 import { CTA } from "./Home";
 
 const tilt = [-2, 1.5, -1, 2, -1.5, 1, -2, 1.5, -1, 2];
@@ -19,10 +19,10 @@ function TeamGrid({ members }: { members: typeof team }) {
           transition={{ type: "spring", stiffness: 220, damping: 16 }}
         >
           <div className="aspect-[4/5] overflow-hidden rounded-3xl bg-[#FF4C00]">
-            <img src={m.photo} alt={m.name} className="h-full w-full object-cover transition-transform duration-700 hover:scale-110" loading="lazy" />
+            <img src={m.photo} alt={m.name} className={`h-full w-full transition-transform duration-700 hover:scale-110 ${m.contain ? "object-contain p-6" : m.role ? "object-cover object-top" : "object-cover object-center"}`} loading="lazy" />
           </div>
           <p className={`${display} mt-3 text-xl leading-tight lg:text-2xl`}>{m.name}</p>
-          <p className={`${serif} text-base lg:text-lg`}>{m.role}</p>
+          {m.role && <p className={`${serif} text-base lg:text-lg`}>{m.role}</p>}
         </motion.div>
       ))}
     </div>
@@ -79,7 +79,6 @@ function Story() {
             <p className="text-lg font-medium leading-snug">
               Every engine we run stands on that foundation: real shelves, real logistics and real relationships, now connected to creators, platforms and data.
             </p>
-            <Tbd>Dummy figures</Tbd>
           </div>
         </div>
 
@@ -237,12 +236,7 @@ export default function About() {
 
       {/* full-width team image */}
       <section className="px-3 pb-24 lg:px-6 lg:pb-40">
-        <div className="grid h-[75vh] min-h-[30rem] w-full place-items-center rounded-3xl border-2 border-dashed border-[#000509]/40 text-center lg:h-[100vh]">
-          <div>
-            <ImageIcon className="mx-auto mb-3 size-10" />
-            <p className="text-sm font-bold uppercase tracking-wider">Full-width team photo placeholder</p>
-          </div>
-        </div>
+        <img src={fullTeam} alt="The Auctus team: 360 Revenue Partner" className="w-full rounded-3xl bg-[#000509]" />
       </section>
 
       <Leaders />
@@ -254,7 +248,7 @@ export default function About() {
             <h2 className={`${display} text-[clamp(3.4rem,9vw,10rem)]`}>
               The Core <Alt className="text-[#FF4C00]">Team</Alt>
             </h2>
-            <p className="flex items-center gap-3"><span className={`${serif} text-2xl `}>{team.length} people</span><Tbd>Dummy team</Tbd></p>
+            <p className="flex items-center gap-3"><span className={`${serif} text-2xl `}>{rest.length} divisions</span></p>
           </div>
           <TeamGrid members={rest} />
         </div>

@@ -1,3 +1,18 @@
+import divAccount from "../assets/team/div-account.jpg";
+import divCreative from "../assets/team/div-creative.jpg";
+import divDigitalops from "../assets/team/div-digitalops.jpg";
+import divC2c from "../assets/team/div-c2c.jpg";
+import divLiveops from "../assets/team/div-liveops.jpg";
+import divStoreops from "../assets/team/div-storeops.jpg";
+import divHrga from "../assets/team/div-hrga.jpg";
+import divFinance from "../assets/team/div-finance.jpg";
+import divLivehost from "../assets/team/div-livehost.jpg";
+import divInterns from "../assets/team/div-interns.jpg";
+import teamAldila from "../assets/team/aldila.jpg";
+import teamFirman from "../assets/team/firman.jpg";
+import teamJohan from "../assets/team/johan.jpg";
+import teamLukas from "../assets/team/lukas.jpg";
+import teamDicha from "../assets/team/dicha.jpg";
 import archiveMkskin from "../assets/archive-mkskin.jpg";
 import archiveBotanical from "../assets/archive-botanical.jpg";
 import archiveLezza from "../assets/archive-lezza.jpg";
@@ -100,22 +115,22 @@ export const cases: {
 
 /* DUMMY team: all names and titles are made up */
 export const team = [
-  { name: "Aldila Septiadi", role: "Co-Founder", photo: photoStudio, lead: true },
-  { name: "Firman Subekti", role: "General Manager", photo: photoEye, lead: true },
-  { name: "Johan Ari Wicaksono", role: "Deputy General Manager", photo: photoShadow, lead: true },
-  { name: "Lukas Cahyadi Gunawan", role: "Creative Director", photo: photoWall, lead: true },
-  { name: "Dicha \"Doch!\" Fernaldi", role: "Creative Director", photo: photoA, lead: true },
-  { name: "Bima Santoso", role: "Head of Democratized Media", photo: photoA },
-  { name: "Salsabila Putri", role: "Head of Social Commerce", photo: photoB },
-  { name: "Dimas Hartono", role: "Head of Official Store", photo: photoC },
-  { name: "Keisha Maharani", role: "Head of C2C Business", photo: photoD },
-  { name: "Fajar Nugroho", role: "Senior Live Commerce Manager", photo: photoE },
-  { name: "Anindya Larasati", role: "Senior Creative Strategist", photo: photoShadow },
-  { name: "Yoga Firmansyah", role: "Marketplace Operations Lead", photo: photoWall },
-  { name: "Citra Wulandari", role: "Creator Community Manager", photo: photoEye },
-  { name: "Rafi Alamsyah", role: "Senior Account Manager", photo: photoB },
-  { name: "Tiara Permata", role: "Creative Producer", photo: photoC },
-] as { name: string; role: string; photo: string; lead?: boolean }[];
+  { name: "Aldila Septiadi", role: "Co-Founder", photo: teamAldila, lead: true },
+  { name: "Firman Subekti", role: "General Manager", photo: teamFirman, lead: true },
+  { name: "Johan Ari Wicaksono", role: "Deputy General Manager", photo: teamJohan, lead: true },
+  { name: "Lukas Cahyadi Gunawan", role: "Creative Director", photo: teamLukas, lead: true },
+  { name: "Dicha \"Doch!\" Fernaldi", role: "Creative Director", photo: teamDicha, lead: true },
+  { name: "Account", role: "", photo: divAccount },
+  { name: "Creative", role: "", photo: divCreative },
+  { name: "Digital Ops", role: "", photo: divDigitalops },
+  { name: "C2C", role: "", photo: divC2c },
+  { name: "Live Ops", role: "", photo: divLiveops },
+  { name: "Store Ops & Data", role: "", photo: divStoreops },
+  { name: "HRGA", role: "", photo: divHrga },
+  { name: "Finance", role: "", photo: divFinance },
+  { name: "Live Host", role: "", photo: divLivehost },
+  { name: "Interns", role: "", photo: divInterns },
+] as { name: string; role: string; photo: string; lead?: boolean; contain?: boolean }[];
 
 export const values = [
   { t: "We Stay Curious", d: "When something gets in the way, we see it as a reason to push further and try something new. We keep experimenting, keep learning and keep surprising people.", bg: "bg-[#FF4C00] text-[#000509]", pic: mascotThink },

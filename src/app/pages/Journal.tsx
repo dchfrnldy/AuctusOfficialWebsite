@@ -3,7 +3,7 @@ import { Link } from "react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight } from "lucide-react";
 import { posts, type PostCategory } from "../data";
-import { Alt, PageHeader, Tbd, display, pad, sans, serif } from "../ui";
+import { Alt, PageHeader, display, pad, sans, serif } from "../ui";
 import { CTA } from "./Home";
 
 const cats: (PostCategory | "All")[] = ["All", "Company Updates", "Insights", "Playbooks"];
@@ -40,7 +40,6 @@ export default function Journal() {
             ))}
             <span className="ml-auto flex items-center gap-3">
               <span className={`${serif} text-xl`}>{list.length} of {posts.length} posts</span>
-              <Tbd>Dummy content</Tbd>
             </span>
           </div>
 
